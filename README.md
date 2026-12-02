@@ -8,7 +8,7 @@
 ```bash
 # 1) 在 github.com 建仓库（例如 luxu），不要勾 README
 # 2) 本地提交
-cd ~/DSH工作区/智能体团队-身份
+cd 本目录
 git init -b main
 git add index.html README.md
 git commit -m "身份页：陆续"
